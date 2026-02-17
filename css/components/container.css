@@ -1,0 +1,16 @@
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+.container h1{
+  color: white;
+}
+.container p{
+  color: rgb(173, 168, 168);
+  font-size: 20px;
+}
+
+.container h4{
+  margin-top: 30px;
+  text-align: center;
+}

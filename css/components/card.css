@@ -1,0 +1,26 @@
+.process-card {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+
+
+}
+.card{
+  width: 200px;
+  border-radius: 3px;
+  box-shadow: 0 0 5px rgb(230, 230, 230);
+  text-align: center;
+  padding: 20px;
+}
+
+.process-card img{
+  width: 180px;
+}
+
+.footer {
+    text-align: center;
+    padding: 60px;
+    background-color: #2c2b2b;
+    color: rgb(170, 177, 177);
+}
